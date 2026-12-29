@@ -1,0 +1,11 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/HotelDetail",
+    "pages/OrderList",
+    "pages/Favorite",
+    "pages/AddressManage",
+    "pages/Setting",
+    "pages/HelpCenter"
+  ]
+}
